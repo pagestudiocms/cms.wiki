@@ -1,5 +1,3 @@
-# Modules
-
 Modules are the most complex form of an add-on. They can have their own database tables, backend control panels, css and JavaScript assets, and their own tags for use in templates.
 
 - Installing a Module
