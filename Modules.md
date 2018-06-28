@@ -8,7 +8,7 @@ To install a module simply add your module files in `<basepath>/application/modu
 Then log in and go to **Dashboard/Addons/Modules**. There you will see a table listing all the modules available for activation/deactivation.
 
 ::note
-    Core modules are not available for activation/deactivation. 
+    Core modules are not available for activation/deactivation. They are activated by default and should remain that way.
     
 ## Creating a Module
 At the minimum you need to create a `details.php` file within the root of your module. That is the only required file you must have.
