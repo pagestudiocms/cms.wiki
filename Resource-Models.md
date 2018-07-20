@@ -27,4 +27,4 @@ class BlogModel extends EavModel
 {
     
 }
-``
+```
