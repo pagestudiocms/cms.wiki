@@ -1,5 +1,3 @@
-# Resource Models 
-
 Executing all CRUD (create, read, update, delete) requests. The resource model contains the SQL code for completing these requests.
 
 Performing additional business logic. For example, a resource model could perform data validation, start processes before or after data is saved, or perform other database operations.
